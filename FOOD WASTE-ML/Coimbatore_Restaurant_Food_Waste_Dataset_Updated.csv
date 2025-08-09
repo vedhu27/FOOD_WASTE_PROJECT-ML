@@ -1,0 +1,101 @@
+Date,Restaurant Name,Day,Weather,Expected Customers,Menu Items,Portion Size,Ingredients Bought (kg),Food Wasted (kg)
+01-06-2025,Sree Annapoorna,Sunday,Sunny,110,"Fried Rice, Gobi",Medium,235,8.56
+01-06-2025,Hotel Junior Kuppanna,Sunday,Sunny,90,"Snacks, Vada, Tea",Medium,132,2.53
+01-06-2025,A2B (Adyar Ananda Bhavan),Sunday,Sunny,317,"Fried Rice, Gobi",Large,105,4.62
+01-06-2025,Barbeque Nation,Sunday,Sunny,202,Buffet,Medium,207,3.66
+01-06-2025,Shree Anandhaas,Sunday,Sunny,399,Buffet,Medium,115,4.48
+01-06-2025,Hari Bhavanam,Sunday,Sunny,251,Buffet,Large,138,4.01
+01-06-2025,Kovai Pazhamudir Nilayam,Sunday,Sunny,248,"Chapathi, Kurma",Small,173,5.96
+01-06-2025,Kebab Street,Sunday,Sunny,270,"Chapathi, Kurma",Medium,229,2.33
+01-06-2025,Sree Sabari Mess,Sunday,Sunny,162,"Parotta, Paneer",Small,121,1.23
+01-06-2025,Kovai Kitchen,Sunday,Sunny,302,Buffet,Small,146,3.8
+02-06-2025,Sree Annapoorna,Monday,Cloudy,301,"Snacks, Vada, Tea",Medium,137,5.29
+02-06-2025,Hotel Junior Kuppanna,Monday,Cloudy,100,"Snacks, Vada, Tea",Large,269,9.25
+02-06-2025,A2B (Adyar Ananda Bhavan),Monday,Cloudy,174,"Chapathi, Kurma",Medium,285,7.69
+02-06-2025,Barbeque Nation,Monday,Cloudy,362,"Parotta, Paneer",Medium,297,13.31
+02-06-2025,Shree Anandhaas,Monday,Cloudy,157,Buffet,Medium,145,2.35
+02-06-2025,Hari Bhavanam,Monday,Cloudy,367,"Chapathi, Kurma",Small,181,2.32
+02-06-2025,Kovai Pazhamudir Nilayam,Monday,Cloudy,177,"Idli, Dosa, Pongal",Large,206,5.97
+02-06-2025,Kebab Street,Monday,Cloudy,117,"Chapathi, Kurma",Large,234,9.89
+02-06-2025,Sree Sabari Mess,Monday,Cloudy,166,"Fried Rice, Gobi",Large,294,8.38
+02-06-2025,Kovai Kitchen,Monday,Cloudy,151,"Snacks, Vada, Tea",Large,273,5.05
+03-06-2025,Sree Annapoorna,Tuesday,Cloudy,352,"Parotta, Paneer",Large,134,1.86
+03-06-2025,Hotel Junior Kuppanna,Tuesday,Cloudy,254,"Idli, Dosa, Pongal",Large,220,8.54
+03-06-2025,A2B (Adyar Ananda Bhavan),Tuesday,Cloudy,176,"Snacks, Vada, Tea",Small,229,10.11
+03-06-2025,Barbeque Nation,Tuesday,Cloudy,286,"Meals, Biryani",Medium,221,6.97
+03-06-2025,Shree Anandhaas,Tuesday,Cloudy,141,Buffet,Small,164,4.61
+03-06-2025,Hari Bhavanam,Tuesday,Cloudy,178,Buffet,Small,110,3.47
+03-06-2025,Kovai Pazhamudir Nilayam,Tuesday,Cloudy,239,South Indian Meals,Small,141,4.34
+03-06-2025,Kebab Street,Tuesday,Cloudy,234,"Parotta, Paneer",Large,219,8.51
+03-06-2025,Sree Sabari Mess,Tuesday,Cloudy,203,"Meals, Biryani",Small,189,5.64
+03-06-2025,Kovai Kitchen,Tuesday,Cloudy,309,South Indian Meals,Small,213,7.08
+04-06-2025,Sree Annapoorna,Wednesday,Rainy,337,Buffet,Medium,243,5.78
+04-06-2025,Hotel Junior Kuppanna,Wednesday,Rainy,171,South Indian Meals,Medium,282,6.26
+04-06-2025,A2B (Adyar Ananda Bhavan),Wednesday,Rainy,257,"Snacks, Vada, Tea",Medium,278,3.95
+04-06-2025,Barbeque Nation,Wednesday,Rainy,154,South Indian Meals,Medium,116,5.11
+04-06-2025,Shree Anandhaas,Wednesday,Rainy,259,"Fried Rice, Gobi",Medium,258,11.6
+04-06-2025,Hari Bhavanam,Wednesday,Rainy,367,"Idli, Dosa, Pongal",Small,285,5.53
+04-06-2025,Kovai Pazhamudir Nilayam,Wednesday,Rainy,186,South Indian Meals,Small,180,4.9
+04-06-2025,Kebab Street,Wednesday,Rainy,88,"Parotta, Paneer",Small,248,9.35
+04-06-2025,Sree Sabari Mess,Wednesday,Rainy,173,"Idli, Dosa, Pongal",Medium,214,5.04
+04-06-2025,Kovai Kitchen,Wednesday,Rainy,175,"Chapathi, Kurma",Large,200,2.28
+05-06-2025,Sree Annapoorna,Thursday,Cloudy,234,"Snacks, Vada, Tea",Small,179,2.95
+05-06-2025,Hotel Junior Kuppanna,Thursday,Cloudy,324,"Chapathi, Kurma",Medium,120,3.55
+05-06-2025,A2B (Adyar Ananda Bhavan),Thursday,Cloudy,122,Buffet,Small,129,1.75
+05-06-2025,Barbeque Nation,Thursday,Cloudy,231,"Chapathi, Kurma",Small,251,8.09
+05-06-2025,Shree Anandhaas,Thursday,Cloudy,257,Buffet,Large,184,2.26
+05-06-2025,Hari Bhavanam,Thursday,Cloudy,112,"Fried Rice, Gobi",Medium,140,5.14
+05-06-2025,Kovai Pazhamudir Nilayam,Thursday,Cloudy,158,"Parotta, Paneer",Large,262,11.88
+05-06-2025,Kebab Street,Thursday,Cloudy,331,"Parotta, Paneer",Large,228,5.93
+05-06-2025,Sree Sabari Mess,Thursday,Cloudy,96,"Meals, Biryani",Small,167,7.15
+05-06-2025,Kovai Kitchen,Thursday,Cloudy,193,South Indian Meals,Medium,135,6.02
+06-06-2025,Sree Annapoorna,Friday,Rainy,357,"Idli, Dosa, Pongal",Medium,204,5.89
+06-06-2025,Hotel Junior Kuppanna,Friday,Rainy,89,"Idli, Dosa, Pongal",Small,262,3.63
+06-06-2025,A2B (Adyar Ananda Bhavan),Friday,Rainy,91,Buffet,Small,283,9.64
+06-06-2025,Barbeque Nation,Friday,Rainy,322,Buffet,Small,146,3.01
+06-06-2025,Shree Anandhaas,Friday,Rainy,180,"Parotta, Paneer",Medium,101,4.97
+06-06-2025,Hari Bhavanam,Friday,Rainy,243,"Idli, Dosa, Pongal",Small,100,1.08
+06-06-2025,Kovai Pazhamudir Nilayam,Friday,Rainy,371,"Fried Rice, Gobi",Medium,289,4.48
+06-06-2025,Kebab Street,Friday,Rainy,288,South Indian Meals,Large,224,5.13
+06-06-2025,Sree Sabari Mess,Friday,Rainy,371,"Fried Rice, Gobi",Medium,282,11.38
+06-06-2025,Kovai Kitchen,Friday,Rainy,220,"Idli, Dosa, Pongal",Small,221,5.61
+07-06-2025,Sree Annapoorna,Saturday,Sunny,342,"Fried Rice, Gobi",Large,300,8.32
+07-06-2025,Hotel Junior Kuppanna,Saturday,Sunny,109,"Fried Rice, Gobi",Medium,129,2.92
+07-06-2025,A2B (Adyar Ananda Bhavan),Saturday,Sunny,124,"Chapathi, Kurma",Medium,173,1.82
+07-06-2025,Barbeque Nation,Saturday,Sunny,303,"Idli, Dosa, Pongal",Large,114,2.63
+07-06-2025,Shree Anandhaas,Saturday,Sunny,267,"Idli, Dosa, Pongal",Large,182,8.87
+07-06-2025,Hari Bhavanam,Saturday,Sunny,170,"Fried Rice, Gobi",Medium,175,5.47
+07-06-2025,Kovai Pazhamudir Nilayam,Saturday,Sunny,232,Buffet,Small,208,3.9
+07-06-2025,Kebab Street,Saturday,Sunny,169,"Snacks, Vada, Tea",Large,293,8.29
+07-06-2025,Sree Sabari Mess,Saturday,Sunny,289,South Indian Meals,Large,287,7.13
+07-06-2025,Kovai Kitchen,Saturday,Sunny,211,"Idli, Dosa, Pongal",Large,225,2.77
+08-06-2025,Sree Annapoorna,Sunday,Sunny,307,Buffet,Large,117,3.97
+08-06-2025,Hotel Junior Kuppanna,Sunday,Sunny,98,"Snacks, Vada, Tea",Small,298,12.91
+08-06-2025,A2B (Adyar Ananda Bhavan),Sunday,Sunny,204,"Fried Rice, Gobi",Small,267,5.63
+08-06-2025,Barbeque Nation,Sunday,Sunny,387,Buffet,Small,216,5.19
+08-06-2025,Shree Anandhaas,Sunday,Sunny,230,"Chapathi, Kurma",Large,279,8.49
+08-06-2025,Hari Bhavanam,Sunday,Sunny,325,"Parotta, Paneer",Medium,222,3.71
+08-06-2025,Kovai Pazhamudir Nilayam,Sunday,Sunny,157,South Indian Meals,Medium,241,2.46
+08-06-2025,Kebab Street,Sunday,Sunny,390,"Fried Rice, Gobi",Large,294,5.31
+08-06-2025,Sree Sabari Mess,Sunday,Sunny,283,"Chapathi, Kurma",Medium,171,7.35
+08-06-2025,Kovai Kitchen,Sunday,Sunny,224,"Parotta, Paneer",Small,129,1.49
+09-06-2025,Sree Annapoorna,Monday,Sunny,242,"Fried Rice, Gobi",Medium,244,5.94
+09-06-2025,Hotel Junior Kuppanna,Monday,Sunny,285,"Idli, Dosa, Pongal",Large,190,9.46
+09-06-2025,A2B (Adyar Ananda Bhavan),Monday,Sunny,198,"Chapathi, Kurma",Medium,228,8.99
+09-06-2025,Barbeque Nation,Monday,Sunny,89,"Idli, Dosa, Pongal",Small,269,9.79
+09-06-2025,Shree Anandhaas,Monday,Sunny,150,"Parotta, Paneer",Small,222,3.51
+09-06-2025,Hari Bhavanam,Monday,Sunny,86,"Parotta, Paneer",Large,134,6.5
+09-06-2025,Kovai Pazhamudir Nilayam,Monday,Sunny,309,"Meals, Biryani",Large,179,2.66
+09-06-2025,Kebab Street,Monday,Sunny,356,"Chapathi, Kurma",Medium,280,12.17
+09-06-2025,Sree Sabari Mess,Monday,Sunny,208,Buffet,Medium,131,3.79
+09-06-2025,Kovai Kitchen,Monday,Sunny,337,"Idli, Dosa, Pongal",Large,127,4.71
+10-06-2025,Sree Annapoorna,Tuesday,Cloudy,393,"Snacks, Vada, Tea",Medium,257,9.38
+10-06-2025,Hotel Junior Kuppanna,Tuesday,Cloudy,293,"Snacks, Vada, Tea",Medium,245,8.09
+10-06-2025,A2B (Adyar Ananda Bhavan),Tuesday,Cloudy,382,"Parotta, Paneer",Medium,253,11.6
+10-06-2025,Barbeque Nation,Tuesday,Cloudy,377,"Fried Rice, Gobi",Small,283,4.37
+10-06-2025,Shree Anandhaas,Tuesday,Cloudy,294,South Indian Meals,Small,116,1.55
+10-06-2025,Hari Bhavanam,Tuesday,Cloudy,330,"Parotta, Paneer",Large,281,10.26
+10-06-2025,Kovai Pazhamudir Nilayam,Tuesday,Cloudy,337,"Chapathi, Kurma",Medium,100,2.12
+10-06-2025,Kebab Street,Tuesday,Cloudy,237,"Parotta, Paneer",Large,171,4.15
+10-06-2025,Sree Sabari Mess,Tuesday,Cloudy,115,"Snacks, Vada, Tea",Medium,216,8.15
+10-06-2025,Kovai Kitchen,Tuesday,Cloudy,307,"Chapathi, Kurma",Medium,295,5.5
